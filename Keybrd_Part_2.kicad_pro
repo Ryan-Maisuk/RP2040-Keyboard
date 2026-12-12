@@ -670,6 +670,14 @@
       "version": 1
     },
     "net_format_name": "",
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -689,7 +697,7 @@
         "uuid": "81b42d2b-3549-47f3-9495-e592cbed5536"
       }
     ],
-    "used_designators": "#PWR1,#PWR4-11,#PWR17,#PWR22,#PWR50-51,#PWR55-56,C1-2,J7,R3,SW2-4,SW28",
+    "used_designators": "#FLG1-3,#PWR1,#PWR4-11,#PWR16-17,#PWR22,#PWR50-51,#PWR55-56,C1-2,J7,R3,SW2-4,SW28",
     "variants": []
   },
   "sheets": [
